@@ -16,9 +16,9 @@ I automate repetitive work and refactor code so it's easier to change and trust.
 ## 🔗 Live demos
 | Project | What it is | Links |
 |---|---|---|
-| Asset custody tracker | Equipment inventory with a custody ledger and an append-only audit trail | [Demo](https://asset-custody-tracker.carlosencinasguerrero.workers.dev) · [Case study](https://c-guerrero.com/projects/asset-custody-tracker/) |
-| First Line | Security awareness course for new hires, with a quiz and certificate | [Demo](https://first-line.carlosencinasguerrero.workers.dev) · [Case study](https://c-guerrero.com/projects/first-line/) |
-| Business website template | Reusable small-business site | [Demo](https://business-website-template.carlosencinasguerrero.workers.dev) · [Case study](https://c-guerrero.com/projects/business-website-template/) |
+| Asset custody tracker | Equipment inventory with a custody ledger and an append-only audit trail | [Demo](https://asset-custody-tracker.carlosencinasguerrero.workers.dev) · [Case study](https://c-guerrero.com/projects/asset-custody-tracker/) · [Code](https://github.com/Undershot123/asset-custody-tracker) |
+| First Line | Security awareness course for new hires, with a quiz and certificate | [Demo](https://first-line.carlosencinasguerrero.workers.dev) · [Case study](https://c-guerrero.com/projects/first-line/) · [Code](https://github.com/Undershot123/first-line) |
+| Business website template | Reusable small-business site | [Demo](https://business-website-template.carlosencinasguerrero.workers.dev) · [Case study](https://c-guerrero.com/projects/business-website-template/) · [Code](https://github.com/Undershot123/business-website-template) |
 | Telegram admin toolkit | CLI for IT account lifecycle: audit, onboard, hand over, offboard | [Case study](https://c-guerrero.com/projects/telegram-admin-toolkit/) |
 
 All demo data is made up.
